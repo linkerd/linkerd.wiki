@@ -11,3 +11,11 @@ rt/*/bindcache/tree/oneshots
 ```
 
 When any of these are non-zero, a cache has been exhausted and parts of the client stack are being built in the request serving path.
+
+Other things our users have found helpful to keep an eye on:
+
+`failure_accrual:removals` - tracks the number of times a host has been removed due to failure accrual.
+
+`loadbalancer:available` - gauge of how many nodes the load balancer thinks are ready to receive traffic.
+
+For more information on the metrics linkerd makes available, see the [linkerd docs](https://linkerd.io/getting-started/admin/#metrics) as well as [the Finagle docs](https://twitter.github.io/finagle/guide/Metrics.html#public-stats)
