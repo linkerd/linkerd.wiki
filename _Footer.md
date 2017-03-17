@@ -1,0 +1,1 @@
+[linkerd.io](https://linkerd.io) | [@linkerd on Twitter](https://twitter.com/linkerd) | [linkerd Slack](https://slack.linkerd.io) | [linkerd-users mailing list](https://groups.google.com/forum/#!forum/linkerd-users)
