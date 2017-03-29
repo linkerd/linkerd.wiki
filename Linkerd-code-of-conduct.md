@@ -1,9 +1,8 @@
-### Community Guidelines
+As a CNCF project, we follow the [CNCF Contributor Code of Conduct](https://github.com/cncf/foundation/blob/master/code-of-conduct.md).
+Additionally, we are committed to the following guidelines adapted
+from the [Rust Code of Conduct](https://www.rust-lang.org/en-US/conduct.html):
 
-We follow both the 
-[Rust Code of Conduct](https://www.rust-lang.org/en-US/conduct.html) and the 
-[Scala Code of Conduct](https://www.scala-lang.org/conduct.html). 
-An extremely brief summary is as follows:
+### Community Guidelines
 
 Our goal is to foster an inclusive and diverse community of technology
 enthusiasts.
@@ -16,7 +15,7 @@ We ask that you keep unstructured critique to a minimum. Disparaging remarks
 about the project are unnecessary and a drain on community morale. Feedback
 should be constructive and relevant. Having passionately held opinions on what
 should improve is encouraged! We hope you will use that enthusiasm to roll up
-your sleeves and get involved by submitting a pull request. We have additional
+your sleeves and get involved by submitting pull requests. We have additional
 guidelines on 
 [how to ask constructive questions](https://github.com/linkerd/linkerd/wiki/How-To-Ask-Questions-in-Slack).
 
