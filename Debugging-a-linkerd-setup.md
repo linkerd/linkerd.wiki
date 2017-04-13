@@ -84,15 +84,19 @@ in service discovery.
 
 Or if all that is fine, linkerd just might be too aggressive in kicking things
 out of the pool. You can
-[configure failureAccrual]({{% linkerdconfig "failure-accrual" %}})
+[configure failureAccrual](https://linkerd.io/config/0.9.1/linkerd/index.html#failure-accrual)
 to be more lenient, or you can
-[mark certain classes]({{% linkerdconfig "http-response-classifiers" %}})
+[mark certain classes](https://linkerd.io/config/0.9.1/linkerd/index.html#http-response-classifiers)
 of errors as retryable. See our
 [circuit breaking blog post](
 https://blog.buoyant.io/2017/01/13/making-microservices-more-resilient-with-circuit-breaking/)
 for more information.
 
 ## Kubernetes environment gotchas
+
+### Network configurations
+
+Running Minikube/CNI/Calico/Weave? See our [[Flavors of Kubernetes|Flavors-of-Kubernetes]] page on getting the default examples to work.
 
 ### `Failed to resolve namerd.default.svc.cluster.local`
 
@@ -106,11 +110,6 @@ the linkerd config.
 Linkerd was unable to reach the k8s dtab store. Often this is because the
 [ThirdPartyResource](https://kubernetes.io/docs/user-guide/thirdpartyresources/)
 is not setup on the cluster.
-
-
-### Running CNI/Calico?
-See our note [here](https://linkerd.io/getting-started/k8s-daemonset/#cni-setups)
-on getting the default examples to work.
 
 ## It's Still Not Working!
 
