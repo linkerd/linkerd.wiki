@@ -19,3 +19,9 @@ Other things our users have found helpful to keep an eye on:
 `loadbalancer:available` - gauge of how many nodes the load balancer thinks are ready to receive traffic.
 
 For more information on the metrics linkerd makes available, see the [linkerd docs](https://linkerd.io/getting-started/admin/#metrics) as well as [the Finagle docs](https://twitter.github.io/finagle/guide/Metrics.html#public-stats)
+
+## Configuration considerations
+
+### `failFast`
+
+If _true_, connection failures are punished aggressively.  This should be set to _false_ on clients that talk to small clusters with fewer than ~3 nodes.
