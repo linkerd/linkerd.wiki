@@ -111,6 +111,17 @@ Linkerd was unable to reach the k8s dtab store. Often this is because the
 [ThirdPartyResource](https://kubernetes.io/docs/user-guide/thirdpartyresources/)
 is not setup on the cluster.
 
+## CI Failures
+
+Linkerd's [CI Config](https://github.com/linkerd/linkerd/blob/master/.circleci/config.yml) runs on `openjdk:8`. To reproduce CI failures in your local environment, do:
+
+```bash
+docker run -it openjdk:8 /bin/bash
+git clone https://github.com/linkerd/linkerd.git
+cd linkerd
+# checkout your branch, run tests
+```
+
 ## It's Still Not Working!
 
 If you're still stumped, come ask your questions in [the linkerd
