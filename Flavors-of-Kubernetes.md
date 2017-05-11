@@ -43,7 +43,7 @@ In the
 [default hello-world example](https://github.com/linkerd/linkerd-examples/blob/master/k8s-daemonset/k8s/hello-world.yml), we use `spec.nodeName` to get the DNS name of the node we are running on. This does not work in minikube.
 
 Instead, look at the [legacy hello-world example](https://github.com/linkerd/linkerd-examples/blob/master/k8s-daemonset/k8s/hello-world-legacy.yml), where  we use `metadata.name` to get the `POD_NAME`
-along with a (hostIP.sh script)[https://github.com/linkerd/linkerd-examples/blob/master/docker/helloworld/hostIP.sh] to determine the host IP.
+along with a [hostIP.sh script](https://github.com/linkerd/linkerd-examples/blob/master/docker/helloworld/hostIP.sh) to determine the host IP.
 
 This issue is tracked at [linkerd/linkerd-examples#45](https://github.com/linkerd/linkerd-examples/issues/45),
 and there is a [proposal to improve Node-local services in Kubernetes](https://github.com/kubernetes/kubernetes/issues/28610).
