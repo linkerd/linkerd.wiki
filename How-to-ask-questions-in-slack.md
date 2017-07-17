@@ -9,9 +9,8 @@ There are already plenty of great guides on how to ask good questions. We especi
 **Describe what you've already tried**, or where you have already searched for an answer. Did you:
 
 * check the linkerd [in-depth](https://linkerd.io/in-depth/) section?
-* check the linkerd [wiki](https://github.com/linkerd/linkerd/wiki)?
+* check the linkerd [discourse](https://discourse.linkerd.io)?
 * check the linkerd [config documentation](https://linkerd.io/config/latest/linkerd/index.html)?
-* check the linkerd [users email list](https://groups.google.com/forum/#!forum/linkerd-users)?
 * google it?
 
 Attempting a few things and then recounting them to the channel achieves a number of good things. First, it bolsters your ability to help yourself and not give up on yourself too early. You are more capable than you think. Second, it shows folks in slack that you are willing to work and contribute in good faith. Third, it stops helpful folks from hitting dead ends you've already been to. And fourth, it improves your knowledge and elevates the community discussion.
