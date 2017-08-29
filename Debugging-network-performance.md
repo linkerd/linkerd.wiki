@@ -1,1 +1,1 @@
-page moved to [discourse](https://discourse.linkerd.io/t/debugging-network-performance/54/3).
+Page moved to [discourse](https://discourse.linkerd.io/t/debugging-network-performance/54/3).
