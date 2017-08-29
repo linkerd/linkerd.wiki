@@ -1,1 +1,1 @@
-page moved to [discourse](https://discourse.linkerd.io/t/debugging-a-linkerd-setup/52/3).
+Page moved to [discourse](https://discourse.linkerd.io/t/debugging-a-linkerd-setup/52/3).
