@@ -32,12 +32,11 @@ of itself a bannable offense.
 
 ### Moderation
 
-If you feel that a channel needs moderation, please message one of the
-following moderators directly: @alex, @siggy, @olix0r, @kl.
+If you feel that a community channel needs moderation, please reach out the
+Linkerd maintainers via the private cncf-linkerd-maintainers@lists.cncf.io mailing list.
 
 Moderators will issue a warning to users who don't follow the code of conduct.
 A second offense results in a temporary ban, a third warrants a permanent ban.
 It's at the moderator's discretion to un-ban a remorseful user, or immediately
-ban a toxic user without warning. Unjustified bans can be appealed by
-contacting banhammer@buoyant.io.
+ban a toxic user without warning.
 
