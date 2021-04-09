@@ -1,1 +1,1 @@
-[linkerd.io](https://linkerd.io) | [@linkerd on Twitter](https://twitter.com/linkerd) | [linkerd Slack](https://slack.linkerd.io) | [linkerd Discourse](https://discourse.linkerd.io)
+[linkerd.io](https://linkerd.io) | [@Linkerd on Twitter](https://twitter.com/linkerd) | [Linkerd Slack](https://slack.linkerd.io)
