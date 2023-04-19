@@ -9,7 +9,7 @@ There are already plenty of great guides on how to ask good questions. We especi
 **Describe what you've already tried**, or where you have already searched for an answer. Did you:
 
 * check the [linkerd1](https://linkerd.io/in-depth/) or [linkerd2](https://linkerd.io/2/reference/) in-depth sections?
-* check the linkerd [discourse](https://discourse.linkerd.io)?
+* check the [Linkerd Support Forum from Buoyant](https://linkerd.buoyant.io)?
 * check the [linkerd1](https://linkerd.io/config/latest/linkerd/index.html) or [linker2](https://linkerd.io/2/tasks/) config documentation?
 * google it?
 
